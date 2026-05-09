@@ -1,0 +1,29 @@
+task: multiclass
+num_classes: 4
+model_name: transformer
+processed_dir: data/processed
+results_dir: results
+protocol: groupkfold
+n_splits: 5
+val_size: 0.2
+batch_size: 64
+epochs: 80
+learning_rate: 0.0003
+weight_decay: 0.0001
+gradient_clip: 1.0
+num_workers: 0
+random_seed: 42
+debug: false
+max_folds: 2
+early_stopping:
+  patience: 12
+model:
+  channels: 8
+  d_model: 64
+  n_heads: 4
+  num_layers: 2
+  dim_feedforward: 128
+  dropout: 0.2
+  pooling: mean
+  max_len: 150
+

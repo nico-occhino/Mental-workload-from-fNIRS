@@ -1,0 +1,52 @@
+# Python cache
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Windows / OS junk
+desktop.ini
+Thumbs.db
+.DS_Store
+
+# Raw and extracted dataset
+data/raw/*
+data/extracted/*
+data/processed/*
+
+# Keep empty folder placeholders
+!data/raw/.gitkeep
+!data/extracted/.gitkeep
+!data/processed/.gitkeep
+
+# Dataset files anywhere
+*.zip
+*.npy
+*.npz
+
+# Model checkpoints
+results/checkpoints/*
+*.pt
+*.pth
+*.ckpt
+
+# Logs and heavy/generated results
+results/logs/*
+results/metrics/*.csv
+results/metrics/*.txt
+results/metrics/*.npz
+results/figures/*.png
+
+# Keep result folders
+!results/checkpoints/.gitkeep
+!results/logs/.gitkeep
+!results/metrics/.gitkeep
+!results/figures/.gitkeep
+
+# IDE
+.vscode/
+.idea/
